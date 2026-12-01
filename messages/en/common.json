@@ -1,0 +1,19 @@
+{
+  "Metadata": {
+    "title": "Islamic Governance OS",
+    "description": "Shariah governance and compliance workflow platform for Islamic banking institutions."
+  },
+  "Shell": {
+    "brand": "Islamic Governance OS",
+    "tagline": "Shariah governance and compliance workflows",
+    "languageLabel": "Language",
+    "english": "English",
+    "urdu": "اردو",
+    "scaffoldTitle": "Foundation scaffold",
+    "scaffoldBody": "This build contains the project structure, bilingual shell, database foundation, and migration runner. Authentication and business-domain modules are intentionally not included yet.",
+    "statusLabel": "System status",
+    "statusValue": "Scaffold only — no authentication, business tables, or approval workflows are enabled.",
+    "disclaimer": "This platform records and routes governance decisions. It does not issue Shariah rulings or claim regulatory approval.",
+    "footer": "Built for Pakistan-first Islamic banking institutions. Development data must always be synthetic."
+  }
+}

@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js
+.next/
+out/
+build/
+next-env.d.ts
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Test and tooling output
+coverage/
+*.tsbuildinfo
+.vitest/
+
+# Local data / volumes
+data/
+*.log
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
